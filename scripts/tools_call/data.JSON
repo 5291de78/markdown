@@ -1,0 +1,21 @@
+[
+    {
+        "type": "function",
+        "function": {
+            "name": "run_system_command",
+            "description": "在本地操作系统上执⾏⼀条系统命令，并返回其输出结果。",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "command": {
+                        "type": "string",
+                        "description": "要执⾏的系统命令，例如 'ls -la' 或 'dir'"
+                    }
+                },
+                "required": [
+                    "command"
+                ]
+            }
+        }
+    }
+]
