@@ -1,0 +1,41 @@
+{
+  "manifest_version": 2,
+  "id": "com.example.my-plugin",
+  "version": "1.0.0",
+  "name": "我的插件",
+  "description": "一个示例插件",
+  "author": {
+    "name": "开发者",
+    "url": "https://github.com/developer"
+  },
+  "license": "MIT",
+  "urls": {
+    "repository": "https://github.com/developer/my-plugin",
+    "homepage": "https://example.com",
+    "documentation": "https://docs.example.com",
+    "issues": "https://github.com/developer/my-plugin/issues"
+  },
+  "host_application": {
+    "min_version": "1.4.0",
+    "max_version": "1.4.99"
+  },
+  "sdk": {
+    "min_version": "2.22.0",
+    "max_version": "2.22.99"
+  },
+  "dependencies": [],
+  "changelog": "CHANGELOG.md",
+  "plugin_type": "tool",
+  "display": {
+    "icon": {
+      "type": "lucide",
+      "value": "wrench"
+    }
+  },
+  "capabilities": ["send.text", "send.emoji", "config.get"],
+  "i18n": {
+    "default_locale": "zh-CN",
+    "locales_path": "i18n",
+    "supported_locales": ["zh-CN", "en-US"]
+  }
+}

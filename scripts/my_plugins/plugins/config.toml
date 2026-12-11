@@ -1,0 +1,40 @@
+[plugin]
+enabled = false
+config_version = "2.4.0"
+
+[summary]
+slot_1 = "24H活跃轨迹"
+slot_2 = "今日话题"
+slot_3 = "群友画像"
+slot_4 = "语出惊人"
+slot_5 = "炫压抑评级"
+max_depression_display = 6
+depression_show_bottom = true
+highlight_time_mode = "消息时间跨度"
+
+[user_summary]
+enabled = true
+view_others_mode = "白名单"
+allowed_users = []
+slot_1 = "3H活跃轨迹"
+slot_2 = "群友画像+炫压抑评级(并排)"
+slot_3 = "语出惊人"
+slot_4 = "无"
+
+[auto_summary]
+enabled = false
+time = "23:00"
+timezone = "Asia/Shanghai"
+min_messages = 10
+target_chats = []
+
+[command_permission]
+mode = "黑名单"
+target_chats = []
+admin_users = []
+
+[advanced]
+model_task = "utils"
+inject_memory = false
+llm_timeout_seconds = 60
+render_timeout_seconds = 25
