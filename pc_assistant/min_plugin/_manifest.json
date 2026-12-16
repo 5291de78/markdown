@@ -1,0 +1,14 @@
+{
+  "manifest_version": 2,
+  "id": "com.example.hello",
+  "version": "1.0.0",
+  "name": "示例插件",
+  "description": "演示命令、工具与 Hook 三类接入面",
+  "author": { "name": "you", "url": "https://github.com/you" },
+  "license": "MIT",
+  "urls": { "repository": "https://github.com/you/hello" },
+  "host_application": { "min_version": "1.4.0", "max_version": "1.4.99" },
+  "sdk": { "min_version": "2.22.0", "max_version": "2.22.99" },
+  "capabilities": ["send.text", "send.emoji", "config.get"],
+  "i18n": { "default_locale": "zh-CN" }
+}

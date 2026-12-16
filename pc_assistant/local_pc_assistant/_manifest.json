@@ -1,0 +1,37 @@
+{
+  "manifest_version": 2,
+  "id": "org.maibot.local-pc-assistant",
+  "version": "0.1.0",
+  "name": "本机 Agent（QQ 私聊）",
+  "description": "仅允许所有者的 QQ 私聊调用本机 PowerShell、文件/代码和 Chrome/Edge 浏览器工具。写入、补丁、删除、终端及浏览器交互均须一次性确认；提供任务管理、输出上限、超时、进程树终止与本地审计。",
+  "author": {
+    "name": "Local User",
+    "url": "http://localhost/"
+  },
+  "license": "MIT",
+  "urls": {
+    "repository": "http://localhost/"
+  },
+  "host_application": {
+    "min_version": "1.4.0",
+    "max_version": "1.4.99"
+  },
+  "sdk": {
+    "min_version": "2.23.0",
+    "max_version": "2.23.99"
+  },
+  "plugin_type": "data",
+  "dependencies": [
+    {
+      "type": "python_package",
+      "name": "playwright",
+      "version_spec": ">=1.58,<2"
+    }
+  ],
+  "capabilities": [
+    "api.call"
+  ],
+  "i18n": {
+    "default_locale": "zh-CN"
+  }
+}
