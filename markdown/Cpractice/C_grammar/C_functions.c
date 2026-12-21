@@ -5,6 +5,7 @@
 #include <windows.h>
 
 void placeholder();
+void alogorithm();
 
 int main() {
     SetConsoleOutputCP(CP_UTF8);
@@ -38,3 +39,4 @@ void placeholder() {
     }
 
 }
+

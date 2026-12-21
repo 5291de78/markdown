@@ -300,7 +300,8 @@ int main(void) {
         }
         else if (choice == 5) {
             long long i;
-            system("cls");
+            system("cls")
+            ;
             show_items(&g_wh);
             if (!read_number("要删除的编号: ", 0, INT_MAX, &i)) break;
             if (delete_(&g_wh, (int)i)) printf("  -> 删除成功\n");

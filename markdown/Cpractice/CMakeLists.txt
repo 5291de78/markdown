@@ -21,3 +21,5 @@ add_executable(C_test C_grammar/test.c)
 add_executable(C_warehouse C_grammar/main.c)
 
 add_executable(linked_list C_grammar/linked_list.c)
+
+add_executable(loop C_grammar/loop.c)
